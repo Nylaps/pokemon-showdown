@@ -1,102 +1,111 @@
 export const ItemsText: { [id: IDEntry]: ItemText } = {
 	abilityshield: {
 		name: "Scudo abilità",
-		shortDesc: null, // NEEDS TRANSLATION
-
+		shortDesc: "L'abilità del portatore non può esser cambiata, soppressa o ignorata dagli effetti", // NEEDS CHECK
+		grammar: "ms",
 		block: "  L’abilità di {POKEMON} è protetta per effetto dello Scudo abilità!",
 	},
 	abomasite: {
-		name: null, // NEEDS TRANSLATION
+		name: "Abomasnowite ",
 		grammar: "fs",
-		shortDesc: null, // NEEDS TRANSLATION
+		shortDesc: "Se tenuta da un Abomasnow, questo item gli permette di Mega Evolversi in battaglia.", // NEEDS CHECK
 	},
 	absolite: {
 		name: "Absolite",
 		grammar: "fs",
-		shortDesc: null, // NEEDS TRANSLATION
+		shortDesc: "Se tenuta da un Absol, questo item gli permette di Mega Evolversi in battaglia.", // NEEDS CHECK
 	},
 	absolitez: {
 		name: "Absolite Z",
-		shortDesc: null, // NEEDS TRANSLATION
+		grammar: "fs",
+		shortDesc: "Se tenuta da un Absol, questo item gli permette di Mega Evolversi in Mega Absol Z.", // NEEDS CHECK
 	},
 	absorbbulb: {
 		name: "Bulbo",
-		shortDesc: null, // NEEDS TRANSLATION
+		grammar: "ms",
+		shortDesc: "Aumenta l'ASp del portatore di 1 stadio se colpito da mosse di tipo Acqua. Uso singolo.", // NEEDS CHECK
 	},
 	adamantcrystal: {
 		name: "Adamasferoide",
-		shortDesc: null, // NEEDS TRANSLATION
+		shortDesc: "Se tenuta da Dialga, le sue mosse di tipo Acciaio e Drago sono potenziate di 1.2×.", // NEEDS CHECK
 	},
 	adamantorb: {
 		name: "Adamasfera",
-		shortDesc: null, // NEEDS TRANSLATION
+		grammar: "fs",
+		shortDesc: "Se tenuta da Dialga, le sue mosse di tipo Acciaio e Drago sono potenziate di 1.2×.", // NEEDS CHECK
 	},
 	adrenalineorb: {
 		name: "Fifasfera",
-		shortDesc: null, // NEEDS TRANSLATION
+		grammar: "fs",
+		shortDesc: "Aumenta la Vel del portatore di 1 stadio se viene afflitto da Prepotenza. Uso singolo.", // NEEDS CHECK
 	},
 	aerodactylite: {
 		name: "Aerodactylite",
 		grammar: "fs",
-		shortDesc: null, // NEEDS TRANSLATION
+		shortDesc: "Se tenuta da un Aerodactyl, questo item gli permette di Mega Evolversi in battaglia.", // NEEDS CHECK
 	},
 	aggronite: {
 		name: "Aggronite",
 		grammar: "fs",
-		shortDesc: null, // NEEDS TRANSLATION
+		shortDesc: "Se tenuta da un Aggron, questo item gli permette di Mega Evolversi in battaglia.", // NEEDS CHECK
 	},
 	aguavberry: {
 		name: "Baccaguava",
-		shortDesc: null, // NEEDS TRANSLATION
+		shortDesc: "Ripristina 1/3 max PS ad 1/4 max PS o meno; confonde se Natura -DSp. Uso singolo.", // NEEDS CHECK
+		grammar: "fs",
 		gen7: {
-			shortDesc: null, // NEEDS TRANSLATION
+			shortDesc: "Ripristina 1/2 max PS ad 1/4 max PS o meno; confonde se Natura -DSp. Uso singolo.", // NEEDS CHECK
 		},
 		gen6: {
-			shortDesc: null, // NEEDS TRANSLATION
+			shortDesc: "Ripristina 1/8 max PS ad 1/2 max PS o meno; confonde se Natura -DSp. Uso singolo.", // NEEDS CHECK
 		},
 	},
 	airballoon: {
 		name: "Palloncino",
-		shortDesc: null, // NEEDS TRANSLATION
-
+		shortDesc: "Il portatore è immune alle mosse di tipo Terra. Scoppia quando il portatore è colpito.", // NEEDS CHECK
+		grammar: "ms",
 		start: "  {POKEMON} fluttua in aria grazie al Palloncino!",
 		end: "  Il Palloncino di {POKEMON} è scoppiato!",
 	},
 	alakazite: {
-		name: null, // NEEDS TRANSLATION
+		name: "Alakazamite", // NEEDS CHECK
 		grammar: "fs",
-		shortDesc: null, // NEEDS TRANSLATION
+		shortDesc: "Se tenuta da un Alakazam, questo item gli permette di Mega Evolversi in battaglia.", // NEEDS CHECK
 	},
 	aloraichiumz: {
 		name: "Aloraicium Z",
-		shortDesc: null, // NEEDS TRANSLATION
+		shortDesc: "Se tenuta da un Raichu di Alola con Fulmine, può usare Elettrosurf Folgorante.", // NEEDS CHECK
+		grammar: "fs",
 	},
 	altarianite: {
-		name: null, // NEEDS TRANSLATION
+		name: "Altarite",
 		grammar: "fs",
-		shortDesc: null, // NEEDS TRANSLATION
+		shortDesc: "Se tenuta da un Altaria, questo item gli permette di Mega Evolversi in battaglia.", // NEEDS CHECK
 	},
 	ampharosite: {
 		name: "Ampharosite",
 		grammar: "fs",
-		shortDesc: null, // NEEDS TRANSLATION
+		shortDesc: "Se tenuta da un Ampharos, questo item gli permette di Mega Evolversi in battaglia.", // NEEDS CHECK
 	},
 	apicotberry: {
 		name: "Baccacocca",
-		shortDesc: null, // NEEDS TRANSLATION
+		shortDesc: "Aumenta la DSp del portatore di 1 stadio quando ad 1/4 max PS o meno. Uso singolo.", // NEEDS CHECK
+		grammar: "fs",
 	},
 	armorfossil: {
 		name: "Fossilscudo",
-		shortDesc: null, // NEEDS TRANSLATION
+		shortDesc: "Può esser rianimato in Shieldon.", // NEEDS CHECK
+		grammar: "ms",
 	},
 	aspearberry: {
 		name: "Baccaperina",
 		grammar: "fs",
-		shortDesc: null, // NEEDS TRANSLATION
+		shortDesc: "Il portatore è curato se congelato. Uso singolo.", // NEEDS CHECK
 	},
 	assaultvest: {
 		name: "Corpetto assalto",
-		shortDesc: null, // NEEDS TRANSLATION
+		grammar: "ms",
+		shortDesc: "Incrementa la DSp del portatore di 1.5×, ma può usare solo mosse che infliggono danni.", // NEEDS CHECK
 	},
 	audinite: {
 		name: "Audinite",
